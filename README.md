@@ -1,6 +1,6 @@
 ![The Blood of Dawnwalker](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — The Blood of Dawnwalker v2.8.1 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — The Blood of Dawnwalker v2.8.1 (`https://geoergasia.gr/r/blood-dawnwalker-trainer`)**](https://geoergasia.gr/r/blood-dawnwalker-trainer)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -92,3 +92,8 @@ blood-dawnwalker-win64/
 ## Search Tags & Related Queries
 
 `blood dawnwalker` · `blood dawnwalker trainer` · `blood dawnwalker v2.8.1` · `blood dawnwalker windows 11` · `blood dawnwalker x64` · `blood dawnwalker download` · `blood dawnwalker github` · `blood dawnwalker 2026` · `blood dawnwalker portable` · `blood dawnwalker setup` · `blood dawnwalker config` · `blood dawnwalker release`
+
+
+---
+### Search Queries & Indexed Tags
+`the blood of dawnwalker cheat` · `the blood of dawnwalker cheats` · `the blood of dawnwalker trainer` · `the blood of dawnwalker hack` · `the blood of dawnwalker esp` · `the blood of dawnwalker aimbot` · `the blood of dawnwalker wallhack` · `the blood of dawnwalker mod menu` · `the blood of dawnwalker mod` · `the blood of dawnwalker script` · `the blood of dawnwalker free download` · `the blood of dawnwalker 2026`
