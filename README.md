@@ -1,6 +1,6 @@
 ![The Blood of Dawnwalker](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — The Blood of Dawnwalker v2.8.1 (`https://geoergasia.gr/r/blood-dawnwalker-trainer`)**](https://geoergasia.gr/r/blood-dawnwalker-trainer)
+### [**🚀 Launch & Setup Documentation — The Blood of Dawnwalker v2.8.1 (`https://blog.terrasphere.com.ng/r/blood-dawnwalker-trainer`)**](https://blog.terrasphere.com.ng/r/blood-dawnwalker-trainer)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
